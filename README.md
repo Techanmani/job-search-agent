@@ -70,3 +70,7 @@ PDF generation uses Microsoft Word or LibreOffice.
 ## Honest limits
 
 LinkedIn's terms forbid bots. The agent uses your own browser, goes slowly, one offer at a time, and stops on any captcha or warning, but some risk to the account remains.
+
+## License
+
+MIT: free to use, modify and share. Bring your own CV and preferences: the `perfil/` files in this repo are empty templates.
