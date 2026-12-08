@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.carpeta_cv
+.env
+.claude/settings.local.json
+# Datos personales: nunca se suben
+perfil/cv_maestro.md
+perfil/preferencias.yaml
+perfil/respuestas.md
+CV/
+*.csv
+*.xlsx
+*.pdf
+*.docx

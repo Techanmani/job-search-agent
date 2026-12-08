@@ -1,0 +1,65 @@
+# Preferencias de búsqueda. Edítalas: el agente y los scripts las leen.
+
+# Carpeta CV en tu ordenador. Déjalo en null para que el agente la busque
+# (Documentos, Escritorio, OneDrive…) y la cree en Documentos/CV si no existe.
+# O pon la ruta exacta, p. ej.  carpeta_cv: "C:/Users/TuUsuario/Documents/CV"
+carpeta_cv: null
+
+# Avisos cuando el agente te necesita (captcha, login, preguntas).
+alertas:
+  segundos_sonido: 10          # suena hasta 10 s o hasta que muevas el ratón
+  # Aviso al móvil (opcional, gratis): instala la app "ntfy" (Android/iPhone), suscríbete a un
+  # tema con nombre largo e inventado (es público para quien lo adivine) y ponlo aquí:
+  ntfy_tema: null   # p. ej. "tu-tema-largo-e-inventado"
+
+dias_maximos_publicacion: 7
+compatibilidad_minima: 60
+max_candidaturas_dia: 10
+modalidad_aceptada: [remoto, hibrido, presencial]
+
+# Salario bruto anual mínimo (EUR) si la oferta lo indica. null = no filtrar.
+salario_minimo:
+  espana: null
+
+linkedin:
+  solo_solicitud_externa: true      # NO Easy Apply / Solicitud sencilla
+  # Nivel de experiencia LinkedIn: 1 prácticas, 2 junior (entry), 3 associate, 4 mid-senior
+  nivel_experiencia: [2, 3, 4]
+  # Ubicaciones: tu ciudad (presencial/híbrido) y remoto en los países que aceptes.
+  ubicaciones:
+    - location: "Tu Ciudad, Región, País"
+      distancia_millas: 25
+    - location: "Otra Ciudad Cercana, Región, País"
+      distancia_millas: 25
+    - location: "Spain"
+      modalidad: [remoto]
+    - location: "European Union"
+      modalidad: [remoto]
+    - location: "United Kingdom"
+      modalidad: [remoto]
+  # Las 6 principales (ritmo humano). Las demás se pueden rotar algún día cambiándolas aquí:
+  # Systems Engineer, Linux Administrator, Network Operations Engineer, Automation Engineer Python, Ingeniero cloud
+  busquedas:
+    - System Administrator
+    - Cloud Engineer AWS
+    - Infrastructure Engineer
+    - IT Operations Engineer
+    - Administrador de sistemas
+    - DevOps Engineer
+
+# Si el título contiene esto, se descarta sin abrirla.
+excluir_titulo:
+  - principal
+  - staff
+  - head of
+  - director
+  - werkstudent
+  - praktikum
+  - internship
+  - sales
+  - vertrieb
+  - account executive
+
+# Empresas a evitar (p. ej. tu empresa actual)
+excluir_empresas:
+  - "Tu empresa actual"
